@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f3ef">
+<title>КрымПошив — одежда и мерч под ключ</title>
+<meta name="description" content="КрымПошив. От разработки до готового брендированного заказа за две недели.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sections.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header id="top" class="header">
+  <div class="header-inner wrap">
+    <a href="#top" class="brand" aria-label="КрымПошив, на главную"><span class="brand-mark" aria-hidden="true">✳</span><span>КРЫМ<br>ПОШИВ</span></a>
+    <nav id="nav" aria-label="Основное меню"><a href="#cases">Кейсы</a><a href="#catalog">Каталог</a><a href="#services">Услуги</a><a href="#offline">Контакты</a></nav>
+    <div class="header-actions"><button class="social" data-contact aria-label="Телефон"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2c-3-1-6-4-7-7l2-2z"/></svg></button><button class="social" data-contact aria-label="ВКонтакте"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7c.5 6.5 4 10 9 10h1v-4c2.5.3 4 2.2 4.7 4H21c-.9-2.7-2.8-4.3-4-5 1.4-1 2.7-2.8 3.2-5H17c-.7 2-2.2 3.7-4 4V7h-3v6C8.3 12.5 7 10.2 6.5 7z"/></svg></button><button class="social" data-contact aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 18-7-3 16-6-5-3 3v-5l8-6-10 5z"/></svg></button><button class="btn small" data-form="Заказать мерч">Заказать мерч <span class="diagonal-arrow" aria-hidden="true">→</span></button></div>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span aria-hidden="true"></span></button>
+  </div>
+  <div class="ticker" aria-label="Бесплатный образец, офис в Москве, сделай стиль с нами"><div class="ticker-track" aria-hidden="true"></div></div>
+</header>
+<main>
+<section class="wrap hero" id="hero" aria-labelledby="hero-title" data-layout="strip">
+  <div class="hero-grid">
+    <div class="hero-media">
+      <div class="mobile-partners" aria-hidden="true"></div>
+      <div class="film"><video id="reel" muted loop playsinline preload="metadata" poster="assets/hero.webp" aria-label="Демонстрационный ролик об одежде и производстве" src="assets/reel.mp4"></video><span class="film-label">ДЕМО · ПРОИЗВОДСТВО И МЕРЧ</span><button id="film-control" type="button" aria-label="Воспроизвести видео">▶</button></div>
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> ОДЕЖДА - МЕРЧ - СУВЕНИРКА - ПОЛИГРАФИЯ</p>
+      <h1 id="hero-title">Производим одежду и <em>мерч под ключ</em> уже 9 лет<span class="period">:</span> до готового заказа за 2 недели<span class="period">.</span></h1>
+      <div class="hero-buttons"><a class="btn outline" href="#cases">Глянуть кейсы <span>↓</span></a><button class="btn blue" data-form="Заказать мерч">Заказать мерч <span class="diagonal-arrow" aria-hidden="true">→</span></button></div>
+      <dl class="facts">
+        <div><dt>Всего две<br>недели</dt><dd>Срок производства партии</dd></div>
+        <div><dt>Собственное<br>производство</dt><dd>Единая точка контроля</dd></div>
+        <div><dt>Полный<br>цикл</dt><dd>Один исполнитель на все задачи</dd></div>
+        <div><dt>Офис<br>в Москве</dt><dd>Чай, кофе, познакомимся? <b>☺</b></dd></div>
+      </dl>
+    </div>
+    <div class="wall-marks" aria-hidden="true"></div>
+    <div class="partner-strip"><div class="partner-label"><strong>300+</strong><span>КЛИЕНТОВ</span></div><div class="strip-marks" aria-hidden="true"></div></div>
+  </div>
+  <div class="variant"><span>Логотипы на первом экране</span><div role="group" aria-label="Варианты первого экрана"><button data-layout-option="strip" aria-pressed="true">2 · Снизу</button><button data-layout-option="wall" aria-pressed="false">2.1 · На фоне</button></div></div>
+</section>
+<section id="cases" class="cases" aria-labelledby="cases-title">
+  <div class="wrap">
+    <div class="section-heading"><h2 id="cases-title">Кейсы<span>.</span></h2><p>Демо коллажей для портфолио</p></div>
+    <div class="case-grid" id="case-grid"></div>
+    <div class="case-end"><button class="btn blue case-cta" data-form="Получить 100+ идей мерча"><span class="cta-label">Получить <strong>100+</strong> идей мерча</span><span class="cta-arrow diagonal-arrow" aria-hidden="true">→</span></button><p>За 9 лет выполнили <strong>1000+</strong> оптовых заказов</p></div>
+  </div>
+</section>
+<section id="services" class="services" aria-labelledby="services-title">
+  <div class="transition">
+    <div class="transition-sticky">
+      <div class="transition-pattern" aria-hidden="true"></div>
+      <div class="title-plate"><p aria-hidden="true">Задачи, которые<br>мы решаем.</p></div>
+    </div>
+  </div>
+  <div class="service-body wrap">
+    <h2 class="service-title" id="services-title">Задачи, которые<br>мы решаем<span>.</span></h2>
+    <div class="service-top"><p>Оказываем полный спектр услуг от разработки и производства до брендирования и упаковки.</p><div class="carousel-controls"><button type="button" id="prev" aria-label="Предыдущая услуга">←</button><button type="button" id="next" aria-label="Следующая услуга">→</button></div></div>
+    <div id="service-track" class="service-track" tabindex="0" role="region" aria-label="Карусель услуг"></div>
+  </div>
+</section>
+<section id="catalog" class="catalog expansion" aria-labelledby="catalog-title">
+  <div class="wrap">
+    <h2 id="catalog-title" class="display-title">Выберите<br>свою базу<span>.</span></h2>
+    <div id="product-grid" class="product-grid"></div>
+  </div>
+  <div class="more-ticker" aria-label="И многое другое"><div class="more-text" aria-hidden="true"><span>ОООООООООООООООООООООООООООООООООО</span><span>ГОЕ ДРУГОЕ&nbsp; <b class="diagonal-arrow">→</b></span></div></div>
+  <div class="wrap catalog-actions">
+    <button class="btn blue" data-resource="ideas">100+ идей мерча</button>
+    <button class="btn outline" data-resource="catalog">Каталог базы</button>
+  </div>
+</section>
+<section id="process" class="process expansion" aria-labelledby="process-title">
+  <div class="wrap"><h2 id="process-title" class="display-title">Из базы<br>в уникальный<br>продукт<span>.</span></h2></div>
+  <div class="process-stage" data-slider="process" role="region" aria-label="Этапы производства">
+    <div class="process-track" id="process-track"></div>
+    <div class="process-tools wrap">
+      <div class="process-progress" id="process-progress" role="group" aria-label="Выбрать этап"></div>
+      <div class="carousel-controls"><button type="button" data-prev aria-controls="process-track" aria-label="Предыдущий этап">←</button><button type="button" data-next aria-controls="process-track" aria-label="Следующий этап">→</button></div>
+    </div>
+  </div>
+</section>
+<section id="why" class="why expansion" aria-labelledby="why-title">
+  <div class="why-scroll">
+    <div class="why-sticky wrap"><h2 id="why-title" class="display-title">И всё-таки,<br>почему мы<span>?</span></h2></div>
+  </div>
+  <div class="why-grid wrap">
+    <article class="why-tile"><span class="why-mark" aria-hidden="true">✳</span><h3>Единая точка контроля</h3><p>Одна команда ведёт заказ от образца до готовой партии.</p></article>
+    <article class="why-tile"><span class="why-mark" aria-hidden="true">◈</span><h3>Фотоотчёт</h3><p>Показываем, как идёт работа над вашим заказом.</p></article>
+    <article class="why-tile why-count"><strong>1000+</strong><h3>выполненных оптовых заказов за 9 лет</h3></article>
+    <aside class="why-form" aria-labelledby="quick-title"><h3 id="quick-title">Обсудим<br>ваш мерч?</h3><div data-enquiry></div></aside>
+    <article class="why-tile"><span class="why-mark" aria-hidden="true">◎</span><h3>Образец</h3><p>Согласуем образец перед запуском партии.</p></article>
+    <article class="why-tile"><span class="why-mark" aria-hidden="true">⌁</span><h3>Оперативная связь</h3><p>Держим в курсе на каждом этапе.</p></article>
+    <article class="why-tile"><span class="why-mark" aria-hidden="true">◒</span><h3>Формат 24 часа</h3><p>Уточним, какие изделия доступны для срочного заказа.</p></article>
+    <article class="why-tile"><span class="why-mark" aria-hidden="true">✦</span><h3>Подарок в конце</h3><p>Детали расскажем при обсуждении заказа.</p></article>
+  </div>
+</section>
+<section class="final-enquiry expansion" id="enquiry" aria-labelledby="enquiry-title">
+  <div class="wrap enquiry-inner">
+    <h2 id="enquiry-title" class="display-title">Давайте сделаем<br>ваш мерч<span>.</span></h2>
+    <div data-enquiry data-detailed></div>
+  </div>
+</section>
+<section class="offline expansion" id="offline" aria-labelledby="offline-title">
+  <div class="wrap offline-inner" data-slider="offline" role="region" aria-label="Офис и производства">
+    <div class="offline-heading">
+      <h2 id="offline-title" class="display-title">Офлайн<span>.</span></h2>
+      <div class="carousel-controls"><button type="button" data-prev aria-controls="offline-panel" aria-label="Предыдущая локация">←</button><button type="button" data-next aria-controls="offline-panel" aria-label="Следующая локация">→</button></div>
+    </div>
+    <div class="offline-panel" id="offline-panel" aria-live="polite"></div>
+    <div class="offline-common"><strong>Офис и два производства</strong><p>Хотите обсудить заказ или посмотреть образцы? Оставьте заявку, чтобы договориться о встрече.</p><a class="btn outline" href="#enquiry">Договориться о встрече</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><a class="brand" href="#top" aria-label="КрымПошив, на главную"><span class="brand-mark" aria-hidden="true">✳</span><span>КРЫМ<br>ПОШИВ</span></a><p>Производство одежды и мерча</p></div>
+    <div><a href="#offline">Контакты</a><button type="button" data-document="details">Реквизиты</button></div>
+    <div><button type="button" data-document="privacy">Политика обработки персональных данных</button><button type="button" data-document="consent">Согласие на обработку персональных данных</button></div>
+  </div>
+</footer>
+<dialog id="modal" aria-labelledby="modal-title"><div class="dialog-inner"><button class="close" aria-label="Закрыть" type="button">×</button><h2 id="modal-title"></h2><div id="modal-content"></div></div></dialog>
+</body>
+</html>
